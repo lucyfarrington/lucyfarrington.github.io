@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Number Entry</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap"
+          rel="stylesheet">
+    
+<link rel="stylesheet" href="final/style.css">
+<script src="final/script.js" defer></script>
+
+ 
+</head>
+
+<body>
+
+    <main class="page">
+        <div class="container">
+
+            <h1 class="page-title">
+                Enter Your Phone Number
+            </h1>
+
+            <p class="page-description">
+                Please enter your phone number below.
+            </p>
+
+            <section class="phone-form">
+
+                <h2 class="form-heading">
+                    Your Phone Number:
+                </h2>
+
+                <label class="phone-label" for="phone-display">
+                    Phone Number
+                </label>
+
+                <div
+                    class="phone-display"
+                    id="phone-display"
+                    aria-live="polite"
+                >
+                    <span class="phone-placeholder">
+                        (___) ___-____
+                    </span>
+                </div>
+
+                <!-- Horizontal keypad -->
+
+                <div class="keypad-section">
+
+                    <p class="keypad-label">
+                        Select a number:
+                    </p>
+
+                    <div class="keypad-scroll">
+
+                        <div class="keypad">
+
+                            <button class="number-button" type="button">
+                                1
+                            </button>
+
+                            <button class="number-button" type="button">
+                                2
+                            </button>
+
+                            <button class="number-button" type="button">
+                                3
+                            </button>
+
+                            <button class="number-button" type="button">
+                                4
+                            </button>
+
+                            <button class="number-button" type="button">
+                                5
+                            </button>
+
+                            <button class="number-button" type="button">
+                                6
+                            </button>
+
+                            <button class="number-button" type="button">
+                                7
+                            </button>
+
+                            <button class="number-button" type="button">
+                                8
+                            </button>
+
+                            <button class="number-button" type="button">
+                                9
+                            </button>
+
+                            <button class="number-button" type="button">
+                                0
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Visual slider for the design.
+                         JavaScript can connect this later. -->
+
+
+                </div>
+
+                <!-- Form controls -->
+
+                <div class="form-controls">
+
+                    <button class="control-button" type="button">
+                        Clear
+                    </button>
+
+                    <button class="control-button" type="button">
+                        Submit
+                    </button>
+
+                </div>
+
+                <p class="small-text" style="margin-top: 1rem;">
+                    Please make sure your phone number is correct.
+                </p>
+
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
