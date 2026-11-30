@@ -1,0 +1,339 @@
+
+/* =========================================
+   DESIGN SYSTEM
+========================================= */
+
+:root {
+    /* Color Palette */
+    --color-primary: #000080;
+    --color-secondary: #2ecc71;
+    --color-accent: #2ecc71;
+    --color-neutral: #071108;
+    --color-highlight: #B5BEC6;
+
+    /* Derived Colors */
+    --color-background: color-mix(
+        in srgb,
+        var(--color-neutral) 10%,
+        white
+    );
+
+    --color-text-dark: var(--color-neutral);
+    --color-text-light: white;
+
+    /* Typography */
+    --font-primary: 'BBH Bogle', sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+}
+
+
+/* =========================================
+   RESET AND BASE STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   PAGE LAYOUT
+========================================= */
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+    padding: var(--spacing-xl);
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.page-description {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-xl);
+}
+
+
+/* =========================================
+   PHONE NUMBER FORM
+========================================= */
+
+.phone-form {
+    width: 100%;
+    overflow: hidden;
+    background-color: white;
+    border: 3px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-xl);
+}
+
+.form-heading {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.phone-label {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+
+/* Phone number display */
+
+.phone-display {
+    width: 100%;
+    min-height: 90px;
+
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+
+    border: 3px solid var(--color-neutral);
+    border-radius: var(--radius-sm);
+
+    background-color: var(--color-background);
+    color: var(--color-primary);
+
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+}
+
+.phone-placeholder {
+    color: var(--color-highlight);
+}
+
+
+/* =========================================
+   HORIZONTAL KEYPAD
+========================================= */
+
+.keypad-section {
+    width: 100%;
+    margin-bottom: var(--spacing-lg);
+}
+
+.keypad-label {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+/*
+   The keypad extends beyond the available width.
+   The native horizontal scrollbar allows users
+   to scroll through the oversized numbers.
+*/
+
+.keypad-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding-bottom: var(--spacing-md);
+
+    border-bottom: 3px solid var(--color-neutral);
+
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+}
+
+.keypad {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: var(--spacing-md);
+
+    width: max-content;
+    min-width: 100%;
+}
+
+
+/* Oversized number buttons */
+
+.number-button {
+    flex: 0 0 auto;
+
+    width: 400px;
+    height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 4px solid var(--color-primary);
+    border-radius: var(--radius-md);
+
+    background-color: var(--color-secondary);
+    color: var(--color-neutral);
+
+    font-size: 24rem;
+    font-weight: 400;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.number-button:hover {
+    background-color: var(--color-highlight);
+}
+
+.number-button:active {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+
+/* =========================================
+   ADDITIONAL FORM CONTROLS
+========================================= */
+
+.form-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-md);
+
+    margin-top: var(--spacing-xl);
+}
+
+.control-button {
+    padding: var(--spacing-md) var(--spacing-lg);
+
+    border: 2px solid var(--color-primary);
+    border-radius: var(--radius-sm);
+
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.control-button:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-neutral);
+}
+
+.small-text {
+    font-size: 0.75rem;
+    color: var(--color-neutral);
+}
+
+
+/* =========================================
+   DESKTOP LAYOUT
+========================================= */
+
+@media (min-width: 900px) {
+    .page {
+        padding: 4rem;
+    }
+
+    .phone-form {
+        padding: 3rem;
+    }
+
+    .phone-display {
+        max-width: 800px;
+    }
+}
+
+
+/* =========================================
+   MOBILE LAYOUT
+========================================= */
+
+@media (max-width: 600px) {
+    .page {
+        padding: var(--spacing-md);
+    }
+
+    .page-title {
+        font-size: 2rem;
+    }
+
+    .page-description {
+        font-size: 0.9rem;
+    }
+
+    .phone-form {
+        padding: var(--spacing-md);
+    }
+
+    .form-heading {
+        font-size: 1.25rem;
+    }
+
+    .phone-display {
+        min-height: 70px;
+        font-size: 1.5rem;
+    }
+
+    /* Larger numbers for mobile */
+
+    .number-button {
+        width: 350px;
+        height: 350px;
+        font-size: 21rem;
+    }
+
+    .keypad {
+        gap: var(--spacing-md);
+    }
+
+    .form-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .control-button {
+        width: 100%;
+    }
+}
