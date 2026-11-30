@@ -252,43 +252,6 @@
             color: var(--color-neutral);
         }
 
-        .scroll-instructions span {
-            white-space: nowrap;
-        }
-
-        .scrollbar {
-            width: 100%;
-            height: 28px;
-
-            appearance: none;
-            -webkit-appearance: none;
-
-            background-color: var(--color-highlight);
-            border: 2px solid var(--color-neutral);
-            border-radius: 0;
-            cursor: pointer;
-        }
-
-        .scrollbar::-webkit-slider-thumb {
-            appearance: none;
-            -webkit-appearance: none;
-
-            width: 70px;
-            height: 24px;
-
-            background-color: var(--color-primary);
-            border: 2px solid var(--color-neutral);
-            border-radius: 0;
-        }
-
-        .scrollbar::-moz-range-thumb {
-            width: 70px;
-            height: 24px;
-
-            background-color: var(--color-primary);
-            border: 2px solid var(--color-neutral);
-            border-radius: 0;
-        }
 
         /* =========================================
            ADDITIONAL FORM CONTROLS
@@ -390,9 +353,6 @@
                 gap: var(--spacing-md);
             }
 
-            .scroll-instructions {
-                font-size: 0.65rem;
-            }
 
             .form-controls {
                 flex-direction: column;
@@ -495,23 +455,10 @@
 
                     </div>
 
-                    <div class="scroll-instructions">
-                        <span>Scroll left</span>
-                        <span>More numbers</span>
-                        <span>Scroll right</span>
-                    </div>
 
                     <!-- Visual slider for the design.
                          JavaScript can connect this later. -->
 
-                    <input
-                        class="scrollbar"
-                        type="range"
-                        min="0"
-                        max="100"
-                        value="0"
-                        aria-label="Scroll through numbers"
-                    >
 
                 </div>
 
