@@ -28,7 +28,7 @@ phoneDisplay.textContent= phoneNumber;
   //submitting
     submitButton.addEventListener("click", function() {
       if (phoneNumber.length === 10){
-        window.alert("Number Entered:" + phoneNumber)
+        window.alert("Number Entered:" + phoneNumber);
                      } else {
           window.alert("Phone number must consist of 10 digits");  }
     });
