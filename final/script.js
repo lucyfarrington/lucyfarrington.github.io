@@ -16,7 +16,7 @@ phoneDisplay.textContent= phoneNumber;
   
       }
     button.style.backgroundcolor=randomcolors();
-    }
+    
   });
 });
 
@@ -33,9 +33,9 @@ phoneDisplay.textContent= phoneNumber;
       if (phoneNumber.length === 10){
         window.alert("Number Entered:" + phoneNumber);
                      } else {
-          window.alert("Phone number must consist of 10 digits");  }
+          window.alert("Phone number must consist of 10 digits to submit ");  }
        
       function randomColors(){
-         return '#' + Math.floor(Math.random() * 16777215).toString(16);
+         return '#' + math.floor(Math.random() * 16777215);
       }
     });
