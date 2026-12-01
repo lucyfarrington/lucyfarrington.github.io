@@ -15,8 +15,11 @@ numberButtons.forEach(button => {
 phoneDisplay.textContent= phoneNumber;
   
       }
-    button.style.backgroundcolor=randomcolors();
-    
+    button.style.backgroundcolor=randomColors();
+       
+      function randomColors(){
+         return '#' + Math.floor(Math.random() * 16777215);
+      }
   });
 });
 
@@ -34,8 +37,5 @@ phoneDisplay.textContent= phoneNumber;
         window.alert("Number Entered:" + phoneNumber);
                      } else {
           window.alert("Phone number must consist of 10 digits to submit ");  }
-       
-      function randomColors(){
-         return '#' + math.floor(Math.random() * 16777215);
-      }
+    
     });
