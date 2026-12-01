@@ -1,7 +1,7 @@
 const phoneDisplay = document.querySelector("#phone-display");
 const submitButton = document.querySelector("#submit-button");
 const clearButton = document.querySelector(".clear-button");
-const numberButtons = document.querrySelectorAll(".number-buttons");
+const numberButtons = document.querrySelectorAll(".number-button");
 
 let phoneNumber = "";
 
