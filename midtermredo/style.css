@@ -33,7 +33,33 @@ html{
     min-height: 100%;
     margin: 0;
 }
-     
+ h1 {
+            font-size: 4rem;
+            font-weight: var(--weight-semibold);
+            margin-bottom: var(--spacing-md);
+            color: var(--color-primary);
+        }
+
+        h2 {
+            font-size: 3rem;
+            font-weight: var(--weight-semibold);
+            margin-bottom: var(--spacing-md);
+            color: var(--color-secondary);
+        }
+
+        h3 {
+            font-size: 1.75rem;
+            font-weight: var(--weight-semibold);
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-accent);
+        }
+
+        p, li {
+            font-size: 1.25rem;
+            margin-bottom: var(--spacing-md);
+             color: var(--color-neutral);
+        }
+
 Body{
     font-family: var(--font-primary);
     font-weight: var(--weight-regular);
@@ -73,38 +99,7 @@ Body{
         }
 
         /* Typography Styles */
-        h1 {
-            font-size: 4rem;
-            font-weight: var(--weight-semibold);
-            margin-bottom: var(--spacing-md);
-            color: var(--color-primary);
-        }
-
-        h2 {
-            font-size: 3rem;
-            font-weight: var(--weight-semibold);
-            margin-bottom: var(--spacing-md);
-            color: var(--color-secondary);
-        }
-
-        h3 {
-            font-size: 1.75rem;
-            font-weight: var(--weight-semibold);
-            margin-bottom: var(--spacing-sm);
-            color: var(--color-accent);
-        }
-
-        .body-text {
-            font-size: 1.25rem;
-            margin-bottom: var(--spacing-md);
-             color: var(--color-neutral);
-        }
-
-        .small-text {
-            font-size: 1rem;
-            color: color-mix(in srgb, var(--color-neutral) 70%, transparent);
-        }
-
+       
         /* Color Palette Section */
         .color-palette {
             display: grid;
