@@ -1,6 +1,6 @@
 const phoneDisplay = document.querySelector("#phone-display");
 const submitButton = document.querySelector("#submit-button");
-const clearButton = document.querySelector(".clear-button");
+const clearButton = document.querySelector("#clear-button");
 const numberButtons = document.querySelectorAll(".number-button");
 
 let phoneNumber = "";
@@ -13,8 +13,8 @@ numberButtons.forEach(button => {
 
     if (phoneNumber.length < 10) {
 
-      phoneNumber += button.textContent();
-phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
+      phoneNumber += button.textContent.trim();
+phoneDisplay.textContent= phoneNumber;
     }
   });
 });
@@ -28,7 +28,7 @@ phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
   //submitting
     submitButton.addEventListener("click", function() {
       if (phoneNumber.length === 10){
-        window.alert("Number Entered:" + (phoneNumber)
+        window.alert("Number Entered:" + phoneNumber)
                      } else {
           window.alert("Phone number must consist of 10 digits");  }
     });
