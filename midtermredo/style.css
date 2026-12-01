@@ -1,6 +1,29 @@
 html{
-    <style>
-        /* CSS Reset and Base Styles */
+    min-height: 100%;
+    margin: 0;
+}
+Body{
+    font-family: 'Saira Semi Condensed',sans-serif;
+    weight-regular: 400;
+    weight-semibold: 600;
+    line-height: /*add height idk*/;
+    background-color: #FCF3E8;
+    color: /*what color is this referring to */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    height: 100%;
+    margin: 1rem;
+    padding-left: 30px;
+    padding-right: 30px;
+    overflow-x: clip
+    overflow-y: auto;
+    overscroll-behavior-y: none;
+    
+}
+header {padding-top: 50px;}
+
+      /*  /* CSS Reset and Base Styles */
         :root {
             /* Color Palette - 5 Core Colors */
             --color-primary: #4E527E;     /* Vibrant Blue */
@@ -159,3 +182,4 @@ html{
         }
     </style>
     <link href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@400;600&display=swap" rel="stylesheet">
+*/
