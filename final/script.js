@@ -17,6 +17,7 @@ numberButtons.forEach(button => {
 phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
     }
   });
+});
 
   //clear button function
   clearButton.addEventListener("click", function() {
