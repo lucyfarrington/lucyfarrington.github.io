@@ -82,7 +82,7 @@ button {
 }
 
 .page-title {
-    font-size: clamp(2rem, 5vw, 3rem);
+    font-size: clamp(3rem, 5vw, 4rem);
     font-weight: 700;
     line-height: 1.1;
     color: var(--color-primary);
@@ -199,8 +199,8 @@ button {
 .number-button {
     flex: 0 0 auto;
 
-    width: 400px;
-    height: 400px;
+    width: 600px;
+    height: 600px;
 
     display: flex;
     align-items: center;
