@@ -7,6 +7,23 @@ const numberButtons = document.querySelectorAll(".number-button");
 
 let phoneNumber = "";
 
+//still need to FORMAT NUMBERS like "(___) ___-____";
+function formatPhoneNum(number){
+  let format="";
+  if (number.length < 0) {
+    format = "(" + number.substring(0,3);
+  }
+
+  if (number.length >=4) {
+    format += ")" + number.substring(0,3);
+  }
+   if (number.length >=7) {
+    format += "-" + number.substring(6,10);
+  }
+
+  return format;
+
+  
 numberButtons.forEach(button => {
   button.addEventListener("click", function(){
 
