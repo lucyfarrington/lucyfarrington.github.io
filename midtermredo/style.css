@@ -197,7 +197,28 @@ Body{
    align-self: start;
    min-width: 0;
   }
-   
+ 
+@media (max-width: 800px) {
+    main section:is(.emeritus) {
+        grid-template-columns: repeat(1fr, 1fr);  }
+}
+
+@media (max-width: 650px) {
+    main section:is(.fall-staff, .emeritus) {
+        grid-template-columns: 1fr;
+    }
+
+ 
+    .zack-weaver {
+        grid-template-columns: 1fr;
+    }
+    .zack-weaver > *, .zack-weaver > img {
+        grid-column: 1;
+        grid-row: auto;}
+    .zack-weaver > img {
+        max-width: 200px;
+    }
+ 
 
   
 
