@@ -1,3 +1,5 @@
+//still need to FORMAT NUMBERS like "(___) ___-____";
+//add another element-- randomizing colors? changing mnumber order? randomized size?
 const phoneDisplay = document.querySelector("#phone-display");
 const submitButton = document.querySelector("#submit-button");
 const clearButton = document.querySelector("#clear-button");
