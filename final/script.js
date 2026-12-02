@@ -15,11 +15,8 @@ numberButtons.forEach(button => {
 phoneDisplay.textContent= phoneNumber;
   
       }
-    button.style.backgroundcolor=randomColors();
-       
-      function randomColors(){
-         return '#' + Math.floor(Math.random() * 16777215);
-      }
+    
+     
   });
 });
 
