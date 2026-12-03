@@ -407,3 +407,15 @@ main section:has(.emeritus) {
             text-decoration-color: var(--color-highlight);
         }
 
+
+ 
+footer {
+    background-color: var(--color-neutral);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+ display: flex;
+ justify-content: left;
+}
+
+
