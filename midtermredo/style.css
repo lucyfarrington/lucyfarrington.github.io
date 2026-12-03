@@ -161,7 +161,7 @@ Body{
 
 }
 
-/*faculty/mischief makers - card grid*/
+/*faculty/mischief makers/home - card grid*/
 
 
 .zack-weaver {
@@ -208,7 +208,7 @@ main section:has(.fall-staff) {
     grid-template-columns: repeat(2, 1fr);
 }
 
-main section:has(.fall-staff) {
+main section:has(.home-card) {
     grid-template-columns: repeat(2, 1fr);
 }
 
