@@ -7,8 +7,9 @@ const numberButtons = document.querySelectorAll(".number-button");
 
 let phoneNumber = "";
 
-//still need to FORMAT NUMBERS like "(___) ___-____";
-function formatPhoneNum(number){
+//format numbers
+//(___) ___-____
+function formatPhoneNumber(number){
   let format="";
   if (number.length < 0) {
     format = "(" + number.substring(0,3);
