@@ -11,7 +11,7 @@ let phoneNumber = "";
 //(___) ___-____
 function formatPhoneNumber(number){
   let format="";
-  if (number.length < 0) {
+  if (number.length > 0) {
     format = "(" + number.substring(0,3);
   }
 
