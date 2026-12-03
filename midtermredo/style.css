@@ -69,25 +69,6 @@ html{
             max-width: 1200px;
             margin: 0 auto;}
 
-/* Color Palette Section */
-        /*from design system but can reuse maybe for some sections*/
- /*.color-palette {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: var(--spacing-md);
-            margin-bottom: var(--spacing-xl);
-        }
-
-        .color-swatch {
-            padding: var(--spacing-md);
-            border-radius: var(--radius-md);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-        }*/
-
         /* Component Styles */
         .button {
             display: inline-block;
@@ -132,7 +113,9 @@ nav {
  position: fixed;
  top: 0;
  left: 0;
- width: 100%
+ width: 100%;
+ z-index: 100;
+ display: flex;
   box-sizing: border-box;
   justify-content: space-between;
   align-items: center;
@@ -143,6 +126,11 @@ nav {
 nav .nav-logo {
  color: #FCF3E8;
  text-decoration: none;
+ font-weight: var(--weight-semibold);
+ gap: var(--spacing-sm);
+ align-items: center;
+ display: flex;
+ margin-right: auto;
 }
 
 nav .nav-logo img {
@@ -152,10 +140,6 @@ nav .nav-logo img {
  display: inline-block;
 }
   
-
- 
-  
-
 /*body*/
 
 Body{
