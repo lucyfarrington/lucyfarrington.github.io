@@ -17,10 +17,10 @@
             --weight-semibold: 600;
      /* Spacing System */
             --spacing-xs: 0.1rem;
-            --spacing-sm: 0.5rem;
-            --spacing-md: 1rem;
-            --spacing-lg: 1.5rem;
-            --spacing-xl: 2rem;
+            --spacing-sm: 0.3rem;
+            --spacing-md: .75rem;
+            --spacing-lg: 1.25rem;
+            --spacing-xl: 1.75rem;
 
             /* Border Radius */
             --radius-sm: 4px;
