@@ -137,19 +137,21 @@ nav .nav-logo {
 nav .nav-logo img {
  width: 50px;
  height: 50px;
- object-fit: contain;
+ object-fit: cover;
  display: inline-block;
 }
   /*page banners - text over image */
 
 .banner {
-        width: 100%;
+        width: 100vw;
  position: relative;
  height: 250px;
  overflow: hidden;
   padding: 0;
   justify-content: center;
   align-items: center;
+ display: flex;
+ 
 }
  
  
@@ -163,6 +165,14 @@ nav .nav-logo img {
      object-position: center;
      z-index: 0;
     }
+
+.banner::after {   
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 0.45);
+    z-index: 1;
+}
 
 .banner h1 {
   font-size: 2.5rem;
@@ -187,7 +197,7 @@ Body{
     min-height: 100vh;
     height: 100%;
     margin: 1rem;
-    var(--spacing-xl);
+    padding:  6rem var(--spacing-xl) var(--spacing-xl);
     overflow-x: clip;
     overflow-y: auto;
     overscroll-behavior-y: none;
