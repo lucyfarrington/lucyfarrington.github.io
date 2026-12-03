@@ -32,7 +32,7 @@ numberButtons.forEach(button => {
     if (phoneNumber.length < 10) {
 
       phoneNumber +=button.textContent.trim();
-phoneDisplay.textContent= phoneNumber;
+phoneDisplay.textContent= phonenumber;
     
      
   });
