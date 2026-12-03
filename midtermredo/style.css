@@ -195,9 +195,9 @@ Body{
 
 main section {
  display: grid;
-   gap: var(--spacing-lg);
+   gap: var(--spacing-md);
     max-width: 1200px;
-    margin: var(--spacing-xl) auto;
+    margin: var(--spacing-lg) auto;
 }
 
 main section > h2 {
@@ -225,7 +225,7 @@ main section:has(.emeritus) {
   border: 3px solid var(--color-accent);
   border-radius: 6px;
   box-sizing: border-box;
-    pading: var(--spacing-sm);
+    padding: var(--spacing-sm);
  }
 .home-card {
   display: grid;
