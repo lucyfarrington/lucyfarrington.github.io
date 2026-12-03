@@ -38,6 +38,7 @@ html{
             font-weight: var(--weight-semibold);
             margin-bottom: var(--spacing-md);
             color: var(--color-primary);
+            text-align: center; }
         }
 
         h2 {
