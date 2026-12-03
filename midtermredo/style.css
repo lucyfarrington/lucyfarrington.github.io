@@ -217,7 +217,7 @@ Body{
 }
 
 
-.rules-image {
+.rules-image img {
         width: 150px; 
  height: 150px;
         position: relative;
@@ -251,14 +251,13 @@ Body{
   grid-column: 1;
   grid-row: 1 / span 10;
   box-sizing: border-box;
-  padding-right: var(--spacing-xs);
  }
 
 main section {
  display: grid;
    gap: var(--spacing-md);
-    max-width: 1200px;
-    margin: var(--spacing-lg) auto;
+    max-width: 1300px;
+    margin: var(--spacing-md) auto;
 }
 
 main section > h2 {
@@ -350,12 +349,12 @@ main section:has(.emeritus) {
  padding-left: 1.5rem;
 }
  
-@media (max-width: 800px) {
+@media (max-width: 950px) {
     main section:has(.emeritus) {
         grid-template-columns: repeat(2, 1fr);  }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 800px) {
     main section:has(.fall-staff, .home-card, .emeritus) {
         grid-template-columns: 1fr;
     }
