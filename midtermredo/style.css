@@ -216,17 +216,27 @@ Body{
 
 }
 
+/* rules n tools */
 
 .rules-image img {
         width: 225px; 
  height: 225px;
     }
+.tools-list {
+  display: flex;
+  gap: var(--spacing-md);
+}
 
 .tools-image img {
         width: 225px; 
  height: 225px;
     }
 /*faculty/mischief makers/home - card grid*/
+
+.tools-list {
+  display: flex;
+  gap: var(--spacing-md);
+}
 
 
 .zack-weaver {
@@ -267,7 +277,6 @@ main section {
 main section > h2 {
     grid-column: 1 / -1;
 }
-
 
 main section:has(.fall-staff) {
     grid-template-columns: repeat(2, 1fr);
