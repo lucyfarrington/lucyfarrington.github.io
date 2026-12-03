@@ -186,7 +186,7 @@ Body{
   height: 200px;
   object-fit: cover;
   display: block;
-  border: 2px var(--color-accent);
+  border: 2px solid var(--color-accent);
   grid-column: 1;
   grid-row: 1 / span 10;
   box-sizing: border-box;
@@ -211,7 +211,7 @@ main section:has(.fall-staff, .home-card) {
 main section:has(.emeritus) {
     grid-template-columns: repeat(3, 1fr);
 }
-   .fall-staff, .emeritus, .home-card {
+   .fall-staff, .emeritus {
   display: grid;
   grid-template-columns: 1fr 140px;
     column-gap: var(--spacing-md);
@@ -220,17 +220,40 @@ main section:has(.emeritus) {
   border: 3px solid var(--color-accent);
   border-radius: 6px;
   box-sizing: border-box;
+    pading: var(--spacing-sm);
+ }
+.home-card {
+  display: grid;
+  grid-template-columns: 1fr 40%;
+    column-gap: var(--spacing-md);
+    align-items: end;
+ background: var(--color-highlight);
+  border: 3px solid var(--color-accent);
+  border-radius: 6px;
+  box-sizing: border-box;
+    pading: var(--spacing-sm);
  }
 
  .emeritus {
   grid-template-columns: 1fr 100px;
  }
 
- .fall-staff > img, .home-card > img, .emeritus > img {
+ .fall-staff > img, .emeritus > img {
   grid-column: 2;
   grid-row: 1;
   width: 100%;
   aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border:  2px solid var(--color-accent);
+  border-radius: 6px;
+  box-sizing: border-box;
+ }
+
+.home-card > img {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   border:  2px solid var(--color-accent);
   border-radius: 6px;
@@ -250,7 +273,7 @@ main section:has(.emeritus) {
  
 @media (max-width: 800px) {
     main section:has(.emeritus) {
-        grid-template-columns: repeat(1fr, 1fr);  }
+        grid-template-columns: repeat(2 1fr);  }
 }
 
 @media (max-width: 650px) {
