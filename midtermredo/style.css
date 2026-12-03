@@ -56,7 +56,7 @@ html{
 
         p, li {
             font-size: 1rem;
-            margin-bottom: var(--spacing-sm);
+            margin-bottom: var(--spacing-xs);
              color: var(--color-neutral);
         }
 
@@ -296,16 +296,17 @@ main section:has(.emeritus) {
  }
 
  .fall-staff > img, .emeritus > img {
-  grid-column: 2;
-  grid-row: 1;
+  grid-column: 1;
+  grid-row: 1 / span 10;
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  display: block;
   border:  2px solid var(--color-accent);
   border-radius: 6px;
   box-sizing: border-box;
  }
-
+ 
 .home-card > img {
   grid-column: 2;
   grid-row: 1;
