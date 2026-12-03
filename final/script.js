@@ -16,7 +16,7 @@ let phoneNumber = "";
  // }
 
 //  if (number.length >=4) {
-    format += ")" + number.substring(0,3);
+    //format += ")" + number.substring(0,3);
 //  }
  //  if (number.length >=7) {
  //   format += "-" + number.substring(6,10);
