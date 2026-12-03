@@ -170,7 +170,7 @@ Body{
  max-width: 80%;
  margin: 1rem auto;
  padding: 1rem 1.5rem;
- background: #90D5FF;
+ background: var(--color-highlight);
  border: 3px solid var(--color-accent);
  border-radius: 5px;
  box-sizing: border-box;
@@ -216,7 +216,7 @@ main section:has(.emeritus) {
   grid-template-columns: 1fr 140px;
     column-gap: var(--spacing-md);
     align-items: end;
- background: #90D5FF;
+ background: var(--color-highlight);
   border: 3px solid var(--color-accent);
   border-radius: 6px;
   box-sizing: border-box;
