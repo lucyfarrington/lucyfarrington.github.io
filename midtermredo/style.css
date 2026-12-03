@@ -251,6 +251,7 @@ Body{
   grid-column: 1;
   grid-row: 1 / span 10;
   box-sizing: border-box;
+  padding-right: var(--spacing-xs);
  }
 
 main section {
