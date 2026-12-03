@@ -22,7 +22,7 @@ function formatPhoneNumber(number){
     format += "-" + number.substring(6,10);
   }
 
-  return format;
+  return format;}
 
   
 numberButtons.forEach(button => {
