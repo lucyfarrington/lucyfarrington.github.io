@@ -245,7 +245,7 @@ main section:has(.emeritus) {
   }
 
 .zack-weaver ul, .fallstaff-info ul, .emeritus-info ul {
- padding-left: 1.25rem;
+ padding-left: 1.5rem;
 }
  
 @media (max-width: 800px) {
