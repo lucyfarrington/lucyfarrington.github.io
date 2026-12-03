@@ -184,9 +184,9 @@ Body{
  grid-template-columns: 220px 1fr;
  max-width: 80%;
  margin: 1rem auto;
- padding: 1 rem 1.5 rem;
+ padding: 1rem 1.5rem;
  background: #90D5FF;
- barder: 3px var(--color-accent);
+ border: 3px solid var(--color-accent);
  border-radius: 5px;
  box-sizing: border-box;
 }
@@ -207,6 +207,25 @@ Body{
   box-sizing: border-box;
  }
 
+main section {
+ display: grid;
+   gap: var(--spacing-lg);
+    max-width: 1200px;
+    margin: var(--spacing-xl) auto;
+}
+
+main section > h2 {
+    grid-column: 1 / -1;
+}
+
+
+main section:has(.fall-staff) {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+main section:has(.emeritus) {
+    grid-template-columns: repeat(3, 1fr);
+}
    .fall-staff, .emeritus {
   display: grid;
   grid-template-columns: 1fr 140px;
@@ -233,12 +252,16 @@ Body{
   box-sizing: border-box;
  }
 
-  .fallstaff-info, -emeritus-info {
+  .fallstaff-info, .emeritus-info {
    grid-column: 1;
    grid-row: 1;
    align-self: start;
    min-width: 0;
   }
+
+.zack-weaver ul, .fallstaff-info ul, .emeritus-info ul {
+ padding-left: 1.25rem;
+}
  
 @media (max-width: 800px) {
     main section:has(.emeritus) {
@@ -262,7 +285,7 @@ Body{
         max-width: 200px;
     }
  
-
+}
   
 
 
