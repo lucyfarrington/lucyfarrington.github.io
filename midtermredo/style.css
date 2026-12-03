@@ -4,8 +4,7 @@
             --color-secondary: #520F18;   /* dark red */
             --color-accent: #A04000;      /* burnt orange */
             --color-neutral: #00293D;     /* dark navy*/
-     
-            --color-highlight: #9EDFFF;   /* light blue */
+           --color-highlight: #E5F3FD;   /* light blue */
 
      /* Derived Colors for Flexibility */
             --color-background: color-mix(in srgb, var(--color-neutral) 10%, #FCF3E8);
