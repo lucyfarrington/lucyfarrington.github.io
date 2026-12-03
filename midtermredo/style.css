@@ -118,7 +118,7 @@ nav {
  z-index: 100;
  display: flex;
   box-sizing: border-box;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
  padding: 1rem, 2rem;
  overflow: hidden;
@@ -204,7 +204,11 @@ main section > h2 {
 }
 
 
-main section:has(.fall-staff, .home-card) {
+main section:has(.fall-staff) {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+main section:has(.fall-staff) {
     grid-template-columns: repeat(2, 1fr);
 }
 
