@@ -9,20 +9,20 @@ let phoneNumber = "";
 
 //format numbers
 //(___) ___-____
-function formatPhoneNumber(number){
-  let format="";
-  if (number.length > 0) {
-    format = "(" + number.substring(0,3);
-  }
+//function formatPhoneNumber(number){
+ // let format="";
+//  if (number.length < 0) {
+ //   format = "(" + number.substring(0,3);
+ // }
 
-  if (number.length >=4) {
+//  if (number.length >=4) {
     format += ")" + number.substring(0,3);
-  }
-   if (number.length >=7) {
-    format += "-" + number.substring(6,10);
-  }
+//  }
+ //  if (number.length >=7) {
+ //   format += "-" + number.substring(6,10);
+ // }
 
-  return format;}
+ // return format;}
 
   
 numberButtons.forEach(button => {
