@@ -126,7 +126,34 @@ html{
             text-decoration-color: var(--color-highlight);
         }
 
+/*nav bar*/
+nav {
+ background-color: var(--color-neutral);
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%
+  justify-content: space-between;
+  align-items: center;
+ padding: 1rem, 2rem;
+ overflow: hidden;
+}
 
+nav .nav-logo {
+ color: #FCF3E8;
+ text-decoration: none;
+}
+
+nav .nav-logo img {
+ width: 50px;
+ height: 50px;
+ object-fit: contain;
+ display: inline-block;
+}
+  
+
+ 
+  
 
 /*body*/
 
