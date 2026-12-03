@@ -239,12 +239,12 @@ background: #90D5FF;
   }
  
 @media (max-width: 800px) {
-    main section:is(.emeritus) {
+    main section:has(.emeritus) {
         grid-template-columns: repeat(1fr, 1fr);  }
 }
 
 @media (max-width: 650px) {
-    main section:is(.fall-staff, .emeritus) {
+    main section:has(.fall-staff, .emeritus) {
         grid-template-columns: 1fr;
     }
 
