@@ -367,7 +367,6 @@ main section:has(.emeritus) {
  
 }
 
-
  
 footer {
     background-color: var(--color-neutral);
@@ -376,6 +375,7 @@ footer {
     padding: 20px;
  display: flex;
  justify-content: left;
+ overflow: hidden;
 }
 
 
