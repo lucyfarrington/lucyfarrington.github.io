@@ -298,8 +298,8 @@ main section:has(.emeritus) {
  }
 
  .fall-staff > img, .emeritus > img {
-  grid-column: 1;
-  grid-row: 1 / span 10;
+  grid-column: 2;
+  grid-row: 1;
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
