@@ -232,9 +232,10 @@ Body{
         width: 225px; 
  height: 225px;
     }
-.tools-list, .policies {
+.tools-list, {
   display: flex;
   gap: var(--spacing-lg);
+ width: 100%;
 }
 /*faculty/mischief makers/home - card grid*/
 
