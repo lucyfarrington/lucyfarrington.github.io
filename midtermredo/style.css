@@ -232,7 +232,7 @@ Body{
         width: 225px; 
  height: 225px;
     }
-.tools-list {
+.tools-list, .policies {
   display: flex;
   gap: var(--spacing-lg);
 }
