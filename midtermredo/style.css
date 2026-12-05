@@ -222,7 +222,8 @@ Body{
         width: 225px; 
  height: 225px;
     }
-.tools-list {
+
+.tools-list, .rules-list {
   display: flex;
   gap: var(--spacing-md);
 }
@@ -387,14 +388,32 @@ main section:has(.emeritus) {
 }
 
  
+
 footer {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);   
+    margin-top: auto;               
     background-color: var(--color-neutral);
-    width: 100%;
-    box-sizing: border-box;
-    padding: 20px;
- display: flex;
- justify-content: left;
- overflow: hidden;
+    padding: var(--spacing-lg) var(--spacing-xl);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+    align-items: start;
 }
 
+footer h3 {
+    font-size: 1.25rem; 
+    margin: 0;
+    color: var(--color-text-light);
+}
+
+footer a {
+    color: var(--color-highlight);
+}
+
+@media (max-width: 650px) {
+    footer {
+        grid-template-columns: 1fr;
+    }
+}
 
