@@ -33,16 +33,20 @@ numberButtons.forEach(button => {
 
     if (phoneNumber.length < 10) {
 
-      phoneNumber +=button.textContent.trim();
+      
+phoneNumber +=button.textContent.trim();
 phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
-    
+       const randomColor = "#" + Math.floor(Math.random() * 16777215)
+            .toString(16)
+            .padStart(6, "0");
+
+        button.style.backgroundColor = randomColor;
      
   });
 });
 
   //clear button
-
-  clearButton.addEventListener("click", function() {
+ clearButton.addEventListener("click", function() {
     phoneNumber = "";
     phoneDisplay.textContent ="(___) ___-____";
 });
