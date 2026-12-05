@@ -9,20 +9,22 @@ let phoneNumber = "";
 
 
 //(___) ___-____
-//function formatPhoneNumber(number){
- // let format="";
-//  if (number.length < 0) {
- //   format = "(" + number.substring(0,3);
- // }
+function formatPhoneNumber(number) {
+  let formatted = "";
 
-//  if (number.length >=4) {
-    //format += ")" + number.substring(0,3);
-//  }
- //  if (number.length >=7) {
- //   format += "-" + number.substring(6,10);
- // }
+  if (number.length > 0) {
+    formatted = "(" + number.substring(0, 3);
+  }
 
- // return format;}
+  if (number.length >= 4) {
+    formatted += ") " + number.substring(3, 6);
+  }
+
+  if (number.length >= 7) {
+    formatted += "-" + number.substring(6, 10);
+  }
+
+  return formatted;}
 
   
 numberButtons.forEach(button => {
@@ -32,7 +34,7 @@ numberButtons.forEach(button => {
     if (phoneNumber.length < 10) {
 
       phoneNumber +=button.textContent.trim();
-phoneDisplay.textContent= phonenumber;
+phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
     
      
   });
