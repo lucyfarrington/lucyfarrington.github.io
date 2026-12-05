@@ -223,21 +223,22 @@ Body{
  height: 225px;
     }
 
-.tools-list, .rules-list {
+.tools-list{
   display: flex;
-  gap: var(--spacing-md);
+  gap: var(--spacing-lg);
 }
 
 .tools-image img {
         width: 225px; 
  height: 225px;
     }
-/*faculty/mischief makers/home - card grid*/
-
 .tools-list {
   display: flex;
-  gap: var(--spacing-md);
+  gap: var(--spacing-lg);
 }
+/*faculty/mischief makers/home - card grid*/
+
+
 
 
 .zack-weaver {
