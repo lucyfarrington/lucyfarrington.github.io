@@ -33,14 +33,12 @@ numberButtons.forEach(button => {
 
     if (phoneNumber.length < 10) {
 
-      
+      // color randomizing
 phoneNumber +=button.textContent.trim();
 phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
        const randomColor = "#" + Math.floor(Math.random() * 16777215)
             .toString(16)
-            .padStart(6, "0");
-
-        button.style.backgroundColor = randomColor;
+button.style.backgroundColor = randomColor;
     }
   });
 });
