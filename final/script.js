@@ -41,7 +41,7 @@ phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
             .padStart(6, "0");
 
         button.style.backgroundColor = randomColor;
-     
+    }
   });
 });
 
