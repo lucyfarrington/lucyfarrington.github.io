@@ -26,6 +26,16 @@ function formatPhoneNumber(number) {
 
   return formatted;}
 
+  // shuffle number order
+function NumberShuffle() {
+  const keypad=document.querySelector(".keypad");
+
+  for (let i =keypad.children.length; i > 0; i--) {
+    const randomnumber = Math.floor(Math.random() * i);
+    keypad.appendChild(keypad.children[randomnumber]);
+  }
+}
+
   
 numberButtons.forEach(button => {
   button.addEventListener("click", function(){
