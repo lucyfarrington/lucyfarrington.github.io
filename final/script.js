@@ -42,10 +42,12 @@ numberButtons.forEach(button => {
 
 
     if (phoneNumber.length < 10) {
+      phoneNumber +=button.textContent.trim();
+phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
+      NumberShuffle();
 
       // color randomizing
-phoneNumber +=button.textContent.trim();
-phoneDisplay.textContent= formatPhoneNumber(phoneNumber);
+
        const randomColor = "#" + Math.floor(Math.random() * 16777215)
             .toString(16)
 button.style.backgroundColor = randomColor;
