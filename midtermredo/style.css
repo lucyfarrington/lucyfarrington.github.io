@@ -213,6 +213,7 @@ Body{
     overflow-x: clip;
     overflow-y: auto;
     overscroll-behavior-y: none;
+ padding: 6rem 3rem 0;
 
 }
 
